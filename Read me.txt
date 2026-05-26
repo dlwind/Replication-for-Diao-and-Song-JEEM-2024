@@ -1,0 +1,15 @@
+Replication files for 
+Diao, Liang, and Huiqian Song. "Does improved tenure security reduce fires? Evidence from the Greece land registry." Journal of Environmental Economics and Management 2024
+
+Dataset is main.dta
+main_bymonth.dta
+weather_station.dta
+farm_structure_panel.dta
+
+
+Please change the directory under Working directory.do 
+Run working_directory.do
+Run run_allscripts.do to generate all tables and figures. 
+
+Alternatively, run the individual do files under scripts for a single table or figure. 
+File names are self-explanatory. E.g. F3.do for Figure 3, TB8.do for Table B8
